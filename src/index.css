@@ -1,12 +1,72 @@
-
 :root {
-  --typography-primary: 'Jost';
+  --typeface-base: 'Inter';
+  --typeface-brand: 'Syne';
+
+  --input-radius: 10px;
+  --bg-light: rgba(240, 240, 240, 0.3);
+  --bg-dark: rgba(36, 36, 36, 0.322);
+  --border-dark: rgba(255, 255, 255, 0.034);
+  --divider-dark: rgba(255, 255, 255, 0.055);
+  --fg-light: #ffffffdc;
+  --fg-light-input: #eeeeee65;
+  --space-md: 14px;
+  --space-lg: 22px;
+  --input-pad: var(--input-radius);
 }
 
-*,
-html,
+html * {
+  font-family: var(--typeface-base);
+  font-size: 13px;
+}
+
 body {
-  font-family: var(--typography-primary);
-  margin:0;
-  padding:0;
+  margin: 0;
+
+  & * {
+    letter-spacing: -0.3px;
+  }
+}
+
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+button {
+  border: none;
+  outline: none;
+  padding: 0;
+  line-height: 1;
+  cursor: pointer;
+  border: none;
+  margin: 0;
+  background-color: transparent;
+  font-weight: 500;
+}
+
+.container {
+  width: min(80%, 800px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+input,
+textarea {
+  outline: none;
+  background-color: transparent;
+  border: none;
+  box-sizing: border-box;
+  color: var(--fg-light-input);
+  font-weight: 500;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--fg-light-input);
+  font-weight: 500;
+}
+
+textarea {
+  resize: none;
 }

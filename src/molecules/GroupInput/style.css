@@ -1,0 +1,6 @@
+.group-input {
+  padding: 0 var(--input-pad);
+  border-radius: var(--input-radius);
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,11 @@
+.size-input {
+  display: flex;
+  align-items: center;
+  padding: var(--input-pad);
+  gap: var(--space-md);
+  border-radius: var(--input-radius);
+
+  & input {
+    flex: 1;
+  }
+}

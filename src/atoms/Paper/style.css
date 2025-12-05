@@ -1,0 +1,8 @@
+.paper-dark {
+  background-color: var(--bg-dark);
+  border: 0.5px solid var(--border-dark);
+}
+
+.paper-light {
+  background-color: var(--bg-light);
+}

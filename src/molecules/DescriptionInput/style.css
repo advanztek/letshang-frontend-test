@@ -1,0 +1,9 @@
+.description-input {
+  padding: var(--input-pad);
+  border-radius: var(--input-radius);
+
+  & texarea {
+    width: 100%;
+    display: block;
+  }
+}

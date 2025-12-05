@@ -1,0 +1,23 @@
+.phone-input {
+  display: flex;
+  align-items: center;
+  padding: var(--input-pad);
+  gap: var(--space-md);
+  border-radius: var(--input-radius);
+
+  & input {
+    flex: 1;
+  }
+
+  & button {
+    --size: 22px;
+    height: var(--size);
+    width: var(--size);
+    color: var(--fg-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-light);
+    border-radius: calc(var(--input-radius) / 2);
+  }
+}

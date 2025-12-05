@@ -1,0 +1,10 @@
+.group-input-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: calc(var(--input-pad) * 1.5) 0;
+
+  &.border {
+    border-bottom: 1px solid var(--divider-dark);
+  }
+}

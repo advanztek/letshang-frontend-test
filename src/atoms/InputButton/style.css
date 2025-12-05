@@ -1,0 +1,10 @@
+button.input-button {
+  background-color: var(--bg-light);
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.5rem;
+  color: var(--fg-light);
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
